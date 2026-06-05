@@ -1,0 +1,15 @@
+{
+  "name": "workshop2",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "public/app.js",
+  "scripts": {
+    "start": "node public/app.js",
+    "dev": "nodemon public/app.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^8.0.0",
+    "nodemon": "^3.1.14"
+  }
+}
